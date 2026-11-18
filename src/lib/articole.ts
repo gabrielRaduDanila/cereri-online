@@ -162,6 +162,16 @@ export const ARTICOLE: ArticolMeta[] = [
     timpCitire: '5 minute',
     cerereLegata: 'cerere-generala',
   },
+  {
+    slug: 'model-imputernicire-simpla-cand-e-valabila-fara-notar',
+    titlu:
+      'Model împuternicire simplă: când e valabilă fără notar și când e obligatorie autentificarea',
+    descriere:
+      'Diferența între împuternicirea simplă și procura notarială, când funcționează doar semnătura olografă (poștă, ANAF, documente uzuale) și când legea cere autentificare (imobile, mașină, bancă, instanță). Model și structură.',
+    dataPublicare: '2026-11-18',
+    timpCitire: '6 minute',
+    cerereLegata: 'cerere-generala',
+  },
 ]
 
 export function getArticol(slug: string): ArticolMeta | undefined {
