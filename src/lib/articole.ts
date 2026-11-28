@@ -172,6 +172,16 @@ export const ARTICOLE: ArticolMeta[] = [
     timpCitire: '6 minute',
     cerereLegata: 'cerere-generala',
   },
+  {
+    slug: 'cerere-indemnizatie-somaj-cuantum-stagiu-termen',
+    titlu:
+      'Cerere indemnizație șomaj: termenul de 30 de zile, condițiile de eligibilitate și cuantumul',
+    descriere:
+      'Ghid specialist pentru dosarul de șomaj: cine are dreptul la indemnizație, stagiul minim de cotizare, cuantumul (75% din media salariilor + majorări), termenul critic de depunere la AJOFM, actele necesare și obligațiile beneficiarului.',
+    dataPublicare: '2026-11-28',
+    timpCitire: '7 minute',
+    cerereLegata: 'cerere-generala',
+  },
 ]
 
 export function getArticol(slug: string): ArticolMeta | undefined {
