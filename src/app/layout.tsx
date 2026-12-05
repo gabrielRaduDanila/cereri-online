@@ -6,9 +6,9 @@ import './globals.css'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://model-cerere.ro'),
-  title: 'Model Cerere PDF Gratuit 2026 — 11 modele oficiale, în 2 min',
+  title: 'Model de Cerere PDF Gratuit 2026 — 11 modele oficiale, în 2 min',
   description:
-    'Model de cerere PDF gratuit: demisie, concediu, adeverințe, contract închiriere, reziliere, cerere primărie. 11 modele oficiale, completate online. Fără cont, fără date salvate.',
+    'Model de cerere PDF gratuit, completat online: demisie, concediu, adeverințe, contract închiriere, reziliere, cerere către primărie. 11 modele oficiale. Fără cont, fără date salvate.',
   alternates: {
     canonical: '/',
   },

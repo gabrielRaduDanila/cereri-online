@@ -9,8 +9,10 @@ export default function Home() {
           Model de cerere — PDF gratuit, în 2 minute
         </h1>
         <p className="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">
-          11 modele de cereri și acte oficiale, completate online. Semnezi cu
-          mouse-ul, descarci instant PDF-ul. Zero cont, zero date salvate.
+          Alege modelul de cerere potrivit, completezi datele online, semnezi
+          cu mouse-ul și descarci instant PDF-ul. 11 modele oficiale, gata de
+          depus la primărie, ANAF, angajator sau orice instituție. Zero cont,
+          zero date salvate.
         </p>
       </section>
 
