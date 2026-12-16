@@ -182,6 +182,16 @@ export const ARTICOLE: ArticolMeta[] = [
     timpCitire: '7 minute',
     cerereLegata: 'cerere-generala',
   },
+  {
+    slug: 'plangere-anpc-procedura-pas-cu-pas-model',
+    titlu:
+      'Plângere la ANPC: procedura pas cu pas, ce intră în competența Protecției Consumatorului și ce nu',
+    descriere:
+      'Ghid specialist pentru plângerea la ANPC: pașii prealabili obligatorii, cum depui plângerea online sau la CJPC, ce documente atașezi, ce poate și ce nu poate face Protecția Consumatorului și alternative când competența lipsește.',
+    dataPublicare: '2026-12-16',
+    timpCitire: '7 minute',
+    cerereLegata: 'cerere-generala',
+  },
 ]
 
 export function getArticol(slug: string): ArticolMeta | undefined {
