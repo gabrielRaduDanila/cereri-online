@@ -361,6 +361,35 @@ export default function ArticolImputernicire() {
           Generează împuternicirea →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>Codul Civil (Legea 287/2009)</strong> — art. 2009-2042 privind mandatul:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Uniunea Națională a Notarilor Publici</strong> — informații despre procurile autentificate:{' '}
+            <a
+              href="https://www.uniuneanotarilor.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              uniuneanotarilor.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

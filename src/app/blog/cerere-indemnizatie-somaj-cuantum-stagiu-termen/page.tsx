@@ -366,6 +366,35 @@ export default function ArticolSomaj() {
           Generează cererea pentru AJOFM →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>Legea 76/2002 privind sistemul asigurărilor pentru șomaj</strong> — cu modificările ulterioare (Legea 283/2022, OUG 71/2024):{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Agenția Națională pentru Ocuparea Forței de Muncă (ANOFM)</strong> — depunere dosar, verificare drepturi, locuri de muncă:{' '}
+            <a
+              href="https://www.anofm.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              anofm.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

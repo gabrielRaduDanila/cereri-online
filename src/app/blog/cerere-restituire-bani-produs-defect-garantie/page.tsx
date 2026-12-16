@@ -307,6 +307,57 @@ export default function ArticolRestituireBani() {
           Generează cererea cu temei legal corect →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>Legea 449/2003 privind vânzarea produselor și garanțiile asociate</strong> — drepturile consumatorului și ierarhia remediilor:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>OUG 140/2021 privind conformitatea bunurilor</strong> — transpune Directiva UE 771/2019:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>OG 21/1992 privind protecția consumatorilor</strong> — cadrul general:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>ANPC — reclamații online</strong> — depunere plângere la Protecția Consumatorilor:{' '}
+            <a
+              href="https://reclamatii.anpc.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              reclamatii.anpc.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

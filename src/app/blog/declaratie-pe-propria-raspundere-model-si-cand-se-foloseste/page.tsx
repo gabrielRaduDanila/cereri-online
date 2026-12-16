@@ -345,6 +345,24 @@ export default function ArticolDeclaratie() {
           Generează declarația pe propria răspundere →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>Codul Penal (Legea 286/2009)</strong> — art. 326 privind falsul în declarații:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

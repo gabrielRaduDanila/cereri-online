@@ -237,6 +237,46 @@ export default function ArticolRezilereTelefonie() {
           Generează cererea de reziliere →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>OUG 111/2011 privind comunicațiile electronice</strong> — cadrul legal pentru reziliere și portabilitate:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Legea 193/2000 privind clauzele abuzive</strong> — temei pentru contestarea clauzelor contractuale:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>ANCOM</strong> — autoritatea pentru comunicații — portabilitate și reclamații:{' '}
+            <a
+              href="https://www.ancom.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              ancom.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

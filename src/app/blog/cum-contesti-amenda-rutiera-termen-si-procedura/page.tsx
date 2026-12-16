@@ -341,6 +341,46 @@ export default function ArticolContestareAmenda() {
           Generează plângerea de contestare →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>OG 2/2001 privind regimul juridic al contravențiilor</strong> — art. 17, 28, 31 — nulități, plată redusă, termen plângere:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>OUG 195/2002 privind circulația pe drumurile publice</strong> — Codul rutier:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Portalul instanțelor de judecată</strong> — identifică judecătoria competentă:{' '}
+            <a
+              href="https://portaljust.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              portaljust.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

@@ -233,6 +233,35 @@ export default function ArticolAdeverintaAngajator() {
           Generează cererea →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>Codul Muncii (Legea 53/2003, republicată)</strong> — art. 34 alin. (5) privind obligația eliberării adeverinței:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Inspecția Muncii</strong> — sesizări privind refuzul eliberării adeverinței:{' '}
+            <a
+              href="https://www.inspectiamuncii.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              inspectiamuncii.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

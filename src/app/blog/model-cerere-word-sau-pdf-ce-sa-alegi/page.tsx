@@ -254,6 +254,35 @@ export default function ArticolWordVsPdf() {
           Vezi toate modelele de cereri →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>Regulamentul eIDAS (UE) nr. 910/2014</strong> — cadrul european pentru semnături electronice:{' '}
+            <a
+              href="https://eur-lex.europa.eu/legal-content/RO/TXT/?uri=CELEX%3A32014R0910"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              eur-lex.europa.eu
+            </a>
+          </li>
+          <li>
+            <strong>Legea 455/2001 privind semnătura electronică</strong> — cadrul național:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">

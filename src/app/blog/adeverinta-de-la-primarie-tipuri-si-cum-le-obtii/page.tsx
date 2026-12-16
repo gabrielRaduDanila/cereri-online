@@ -226,6 +226,46 @@ export default function ArticolAdeverintaPrimarie() {
           Generează cererea de adeverință →
         </Link>
 
+
+        <h2 className="text-2xl font-bold text-slate-900 pt-4">
+          Surse oficiale
+        </h2>
+        <ul className="list-disc pl-6 space-y-2 text-slate-700">
+          <li>
+            <strong>OG 27/2002 privind reglementarea activității de soluționare a petițiilor</strong> — termenul de 30 zile pentru răspuns:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Legea 544/2001 privind liberul acces la informații de interes public</strong> — cadrul pentru cereri de informații:{' '}
+            <a
+              href="https://legislatie.just.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              legislatie.just.ro
+            </a>
+          </li>
+          <li>
+            <strong>Ghișeul.ro — portal național pentru plăți și solicitări online</strong> — depunere cereri în format electronic:{' '}
+            <a
+              href="https://www.ghiseul.ro/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-blue-700 hover:underline"
+            >
+              ghiseul.ro
+            </a>
+          </li>
+        </ul>
+
         <hr className="border-slate-200 my-8" />
 
         <p className="text-sm text-slate-500">
