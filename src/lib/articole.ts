@@ -192,6 +192,16 @@ export const ARTICOLE: ArticolMeta[] = [
     timpCitire: '7 minute',
     cerereLegata: 'cerere-generala',
   },
+  {
+    slug: 'contul-junior-centenar-prima-de-stat-si-cum-functioneaza',
+    titlu:
+      'Contul Junior Centenar: cum funcționează prima de 600 lei de la stat pentru copii',
+    descriere:
+      'Ghid despre programul gROwth — Contul individual de economii Junior Centenar: cine beneficiază, prima de stat de 600 lei/an, dobândă 3%, cum depui banii la Trezorerie, când și cum se retrag la 18 ani, situații excepționale de retragere anticipată.',
+    dataPublicare: '2026-12-16',
+    timpCitire: '6 minute',
+    cerereLegata: 'cerere-generala',
+  },
 ]
 
 export function getArticol(slug: string): ArticolMeta | undefined {
