@@ -202,6 +202,16 @@ export const ARTICOLE: ArticolMeta[] = [
     timpCitire: '6 minute',
     cerereLegata: 'cerere-generala',
   },
+  {
+    slug: 'venitul-minim-de-incluziune-vmi-cine-beneficiaza',
+    titlu:
+      'Venitul Minim de Incluziune (VMI): cine are dreptul, cum se calculează și cum se depune cererea',
+    descriere:
+      'Ghid specialist despre VMI (Legea 196/2016): cele două componente — Sprijin pentru incluziune și Sprijin pentru familia cu copii, pragurile de eligibilitate 2026, formula de calcul, procedura de depunere la primăria domiciliului.',
+    dataPublicare: '2026-12-23',
+    timpCitire: '6 minute',
+    cerereLegata: 'cerere-generala',
+  },
 ]
 
 export function getArticol(slug: string): ArticolMeta | undefined {
