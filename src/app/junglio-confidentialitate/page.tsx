@@ -52,7 +52,7 @@ export default function PoliticaJunglio() {
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900">
           Politica de confidențialitate — Junglio
         </h1>
-        <p className="mt-2 text-sm text-slate-500">Ultima actualizare: ZZ septembrie 2026</p>
+        <p className="mt-2 text-sm text-slate-500">Ultima actualizare: 25 decembrie 2026</p>
         <p className="mt-4 text-lg text-slate-600">
           Junglio este o aplicație educativă pentru copii de 6-11 ani, cu jocuri făcute după
           programa școlară din România. Politica asta spune, pe scurt și fără ocolișuri, ce se
@@ -143,7 +143,11 @@ export default function PoliticaJunglio() {
           </li>
           <li>
             <strong>numele de junglă</strong> — un nume ales de aplicație dintr-o listă închisă,
-            de felul „Delfinul Isteț”. Nu e scris de copil și nu poate fi schimbat în text liber;
+            de felul „Delfinul Isteț”. Nu e scris de copil și nu poate fi schimbat în text liber.
+            Pleacă și ca număr — poziția numelui în listă — ca telefonul care îl citește să-l poată
+            scrie în limba lui; altfel un copil care joacă în altă limbă ar vedea numele celorlalți
+            în română. Numărul și numele sunt același lucru scris în două feluri: nimic în plus
+            despre copil nu pleacă odată cu el;
           </li>
           <li>
             <strong>avatarul</strong> — emoji-ul ales de copil dintr-o listă a noastră;

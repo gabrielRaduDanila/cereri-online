@@ -32,6 +32,18 @@ const CE_PLEACA: [string, RegExp, string][] = [
   // ⚠ Al cincilea, adăugat pe 6 septembrie 2026, când userul a cerut ca și TRIBURILE să fie
   // adevărate: fără el nu se poate face nici clasamentul din trib, nici cel dintre triburi.
   ['trib', /trib/i, 'din ce trib e copilul — una din patru valori dintr-o listă închisă'],
+  // ⚠ AL ȘASELEA CÂMP, 25 decembrie 2026 — ȘI NU E O INFORMAȚIE ÎN PLUS.
+  //
+  // Pe profil german, sub coroana Ligii scria „Vulpea Descurcăreață“: numele de junglă se
+  // făcea pe telefonul care câștiga titlul și pleca gata scris, în limba aceluia. Acum pleacă
+  // și ca NUMĂR (poziția numelui în listă), iar fiecare telefon îl scrie în limba lui.
+  //
+  // Cele 2800 de sloturi dau 2800 de combinații diferite de nume în cele patru limbi, deci
+  // numărul spune exact cât spune numele — măsurat în aplicație, numeDinSlot.test.js. De aceea
+  // pagina spune mai departe „cinci lucruri“: e același lucru scris în două feluri, nu un al
+  // șaselea lucru știut despre copil. Dar TREBUIE spus, altfel politica tace despre un câmp
+  // care chiar pleacă de pe telefon.
+  ['slot', /ca num[ăa]r|pozi[țt]ia numelui/i, 'că numele pleacă și ca număr, și de ce'],
 ]
 
 // Ce trebuie spus limpede, dincolo de listă.
@@ -84,8 +96,17 @@ describe('politica de mâine (se publică odată cu clasamentul, nu înainte)', 
   // Cele două gărzi se prind una pe alta: aici se cere locul gol, iar garda paginii publicate
   // (page.test.tsx) cere o dată adevărată. Dacă cineva copiază ciorna peste page.tsx și uită să
   // pună data, pică acolo. Dacă pune data prea devreme, pică aici.
-  it('cât timp e ciornă, data e un loc gol', () => {
-    expect(cod).toMatch(/Ultima actualizare: ZZ /)
+  // ⚠ RĂSTURNATĂ PE 25 DECEMBRIE 2026. Garda cerea aici locul gol „ZZ“, fiindcă fișierul ăsta
+  // era ciorna politicii de mâine, nepăzită de nimeni în afară. Între timp ciorna a fost copiată
+  // peste pagina publicată și e singura de pe ruta aceea — adică locul gol a ajuns LIVE: pe
+  // model-cerere.ro/junglio-confidentialitate scria, negru pe alb, „Ultima actualizare: ZZ
+  // septembrie 2026“. Văzut deschizând chiar pagina publicată, nu citind codul.
+  //
+  // O politică de confidențialitate cu un loc gol în ea e citită și de părinți, și de verificatorul
+  // de la Google. Deci garda cere acum exact pe dos: o dată adevărată.
+  it('data de pe pagina publicată e o dată adevărată, nu un loc gol', () => {
+    expect(cod).not.toMatch(/Ultima actualizare: ZZ/)
+    expect(cod).toMatch(/Ultima actualizare: \d{1,2} [a-zăâîșț]+ \d{4}/)
   })
 
   it('rămâne ascunsă din căutări, dar deschisă oricui are linkul', () => {
@@ -105,7 +126,7 @@ describe('politica de mâine (se publică odată cu clasamentul, nu înainte)', 
     if (!fs.existsSync(caleApp)) {
       // Nu se sare în tăcere: se spune de ce n-a fost verificat.
       console.warn('randulMeu.js nu e pe disc — lista de câmpuri n-a putut fi confruntată cu aplicația')
-      expect(CE_PLEACA.length).toBe(5)
+      expect(CE_PLEACA.length).toBe(6)
       return
     }
     const sursa = fs.readFileSync(caleApp, 'utf8')
